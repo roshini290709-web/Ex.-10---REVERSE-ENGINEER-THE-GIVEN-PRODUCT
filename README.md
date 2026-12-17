@@ -1,6 +1,5 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
-
-### DATE: 
+# EM.   - REVERSE ENGINEER THE GIVEN PRODUCT
+### DATE: 17/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -31,12 +30,12 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+### <img width="870" height="492" alt="Screenshot 2026-12-17 210021" src="https://github.com/user-attachments/assets/50541358-a507-4c16-8e49-f449c9ab60e6" />
+Output:
 
-### Output:
 
-
-### Name:
-### Register Number:
+### Name: Roshini M
+### Register Number:26010166
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
